@@ -1,4 +1,4 @@
-# Attention Misses Visual Risk: Risk-Adaptive Steering for Multimodal Safety Alignment (ECCV 2026)
+# Attention Misses Visual Risk: Risk-Adaptive Steering for Multimodal Safety Alignment (ECCV 2026) 
 
 Official implementation of **"Attention Misses Visual Risk: Risk-Adaptive Steering for Multimodal Safety Alignment"** (ECCV 2026).
 [[Paper]](https://arxiv.org/abs/2510.13698)
